@@ -74,11 +74,11 @@ if (!reducedMotion) {
   }
 }
 
-if ('IntersectionObserver' in window) {
-  const revealTargets = document.querySelectorAll('.section, .stats, footer, .education-panel, .timeline article, .grid article, .certs li');
+if ('IntersectionObserver' in window && !reducedMotion) {
+  const revealTargets = document.querySelectorAll('.section h2, .section > .wide, .stats, footer, .education-panel, .timeline article, .grid article, .certs li, .certificate-card, .hero-text > *');
   revealTargets.forEach((element, index) => {
     element.classList.add('reveal');
-    if (element.matches('.grid article, .timeline article, .certs li')) {
+    if (element.matches('.grid article, .timeline article, .certs li, .certificate-card, .hero-text > *')) {
       element.classList.add(`reveal-delay-${(index % 3) + 1}`);
     }
   });
@@ -86,9 +86,7 @@ if ('IntersectionObserver' in window) {
   root.classList.add('js-ready');
   const revealObserver = new IntersectionObserver(entries => {
     entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add('in');
-      revealObserver.unobserve(entry.target);
+      entry.target.classList.toggle('in', entry.isIntersecting);
     });
   }, { threshold: 0.12 });
   revealTargets.forEach(element => revealObserver.observe(element));

@@ -90,32 +90,49 @@ if ('IntersectionObserver' in window && !reducedMotion) {
     });
   }, { threshold: 0.12 });
   revealTargets.forEach(element => revealObserver.observe(element));
+}
 
-  const counters = document.querySelectorAll('[data-count]');
-  const counterObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      const element = entry.target;
-      const target = Number(element.dataset.count);
-      const suffix = element.dataset.suffix || '';
-      if (!target) {
-        element.textContent = `0${suffix}`;
-        counterObserver.unobserve(element);
-        return;
-      }
+const counters = document.querySelectorAll('[data-count]');
+function setFinalCounterValues() {
+  counters.forEach(element => {
+    const suffix = element.dataset.suffix || '';
+    element.textContent = `${element.dataset.count}${suffix}`;
+  });
+}
 
-      const startedAt = performance.now();
-      const duration = 1100;
-      function countUp(now) {
-        const progress = Math.min((now - startedAt) / duration, 1);
-        element.textContent = `${Math.floor(progress * target)}${suffix}`;
-        if (progress < 1) requestAnimationFrame(countUp);
-      }
-      requestAnimationFrame(countUp);
-      counterObserver.unobserve(element);
+if ('IntersectionObserver' in window && !reducedMotion) {
+  const stats = document.querySelector('.stats');
+  if (stats) {
+    counters.forEach(element => {
+      element.textContent = `0${element.dataset.suffix || ''}`;
     });
-  }, { threshold: 0.6 });
-  counters.forEach(element => counterObserver.observe(element));
+
+    const counterObserver = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      counterObserver.disconnect();
+
+      counters.forEach(element => {
+        const target = Number(element.dataset.count);
+        const suffix = element.dataset.suffix || '';
+        const startedAt = performance.now();
+        const duration = 1200;
+
+        function countUp(now) {
+          const progress = Math.min((now - startedAt) / duration, 1);
+          const easedProgress = 1 - Math.pow(1 - progress, 3);
+          element.textContent = `${Math.round(easedProgress * target)}${suffix}`;
+          if (progress < 1) requestAnimationFrame(countUp);
+        }
+
+        requestAnimationFrame(countUp);
+      });
+    }, { threshold: 0.25 });
+    counterObserver.observe(stats);
+  } else {
+    setFinalCounterValues();
+  }
+} else {
+  setFinalCounterValues();
 }
 
 document.querySelectorAll('.grid article').forEach(card => {

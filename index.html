@@ -13,17 +13,17 @@
 <body>
 
 <div class="tech-atmosphere" aria-hidden="true">
-  <span class="tech-float">AWS</span>
+  <span class="tech-float"><span class="brand-icon brand-icon--aws"></span>AWS</span>
   <span class="tech-float">EC2</span>
   <span class="tech-float">S3</span>
-  <span class="tech-float">Docker</span>
-  <span class="tech-float">Kubernetes</span>
-  <span class="tech-float">Jenkins</span>
-  <span class="tech-float">Terraform</span>
-  <span class="tech-float">Git</span>
-  <span class="tech-float">Linux</span>
-  <span class="tech-float">PostgreSQL</span>
-  <span class="tech-float">Nginx</span>
+  <span class="tech-float"><span class="brand-icon brand-icon--docker"></span>Docker</span>
+  <span class="tech-float"><span class="brand-icon brand-icon--kubernetes"></span>Kubernetes</span>
+  <span class="tech-float"><span class="brand-icon brand-icon--jenkins"></span>Jenkins</span>
+  <span class="tech-float"><span class="brand-icon brand-icon--terraform"></span>Terraform</span>
+  <span class="tech-float"><span class="brand-icon brand-icon--git"></span>Git</span>
+  <span class="tech-float"><span class="brand-icon brand-icon--linux"></span>Linux</span>
+  <span class="tech-float"><span class="brand-icon brand-icon--postgresql"></span>PostgreSQL</span>
+  <span class="tech-float"><span class="brand-icon brand-icon--nginx"></span>Nginx</span>
   <span class="tech-float">CI/CD</span>
 </div>
 
@@ -40,6 +40,10 @@
   </nav>
   <button class="burger" aria-label="Open menu" aria-expanded="false">Menu</button>
 </header>
+
+<section class="quote-banner" aria-label="Inspirational quote">
+  <p>"The <span>best brains</span> of the nation may be found on the <span>last benches</span> of the classroom."</p>
+</section>
 
 <main id="top">
 <section class="hero">
@@ -61,9 +65,9 @@
 </section>
 
 <section class="stats">
-  <div><b data-count="40" data-suffix="%">40%</b><span>less manual monitoring</span></div>
-  <div><b data-count="9">9</b><span>AWS services in one dashboard</span></div>
-  <div><b data-count="10" data-suffix="+">10+</b><span>certifications and courses</span></div>
+  <div><b data-count="40" data-suffix="%">0%</b><span>less manual monitoring</span></div>
+  <div><b data-count="9">0</b><span>AWS services in one dashboard</span></div>
+  <div><b data-count="10" data-suffix="+">0+</b><span>certifications and courses</span></div>
   <div><b data-count="0">0</b><span>downtime restarts with PM2</span></div>
 </section>
 
@@ -84,13 +88,13 @@
 <section id="skills" class="section skills">
   <h2>Skills</h2>
   <div class="grid">
-    <article class="aws-skill-card"><div class="skill-card-heading"><h3>AWS Cloud</h3><span class="aws-logo" aria-label="Amazon Web Services">aws</span></div><p class="pills"><i>EC2</i><i>ALB</i><i>VPC</i><i>S3</i><i>CloudFront</i><i>IAM</i><i>RDS</i><i>Route 53</i><i>Lambda</i><i>API Gateway</i><i>SNS</i><i>SQS</i><i>CloudWatch</i><i>Auto Scaling</i><i>AWS CLI</i></p></article>
-    <article><h3>IaC and CI/CD</h3><p class="pills"><i>Terraform</i><i>Jenkins</i><i>GitHub Webhooks</i><i>Git</i><i>Docker</i></p></article>
-    <article><h3>Monitoring</h3><p class="pills"><i>Prometheus</i><i>Grafana</i><i>Node Exporter</i><i>CloudWatch Alarms</i><i>SNS Alerts</i></p></article>
-    <article><h3>Linux</h3><p class="pills"><i>RHEL</i><i>CentOS</i><i>Debian</i><i>Bash</i><i>Cron</i><i>Rsync</i><i>LVM</i><i>SSH hardening</i></p></article>
-    <article><h3>Web and deployment</h3><p class="pills"><i>Nginx</i><i>Apache</i><i>Tomcat</i><i>PM2</i><i>Load balancing</i><i>LAMP</i></p></article>
+    <article class="aws-skill-card"><div class="skill-card-heading"><h3>AWS Cloud</h3><span class="aws-logo" aria-label="Amazon Web Services"><span class="brand-icon brand-icon--aws" aria-hidden="true"></span></span></div><p class="pills"><i>EC2</i><i>ALB</i><i>VPC</i><i>S3</i><i>CloudFront</i><i>IAM</i><i>RDS</i><i>Route 53</i><i>Lambda</i><i>API Gateway</i><i>SNS</i><i>SQS</i><i>CloudWatch</i><i>Auto Scaling</i><i>AWS CLI</i></p></article>
+    <article><h3>IaC and CI/CD</h3><p class="pills"><i><span class="brand-icon brand-icon--terraform" aria-hidden="true"></span>Terraform</i><i><span class="brand-icon brand-icon--jenkins" aria-hidden="true"></span>Jenkins</i><i>GitHub Webhooks</i><i><span class="brand-icon brand-icon--git" aria-hidden="true"></span>Git</i><i><span class="brand-icon brand-icon--docker" aria-hidden="true"></span>Docker</i></p></article>
+    <article><h3>Monitoring</h3><p class="pills"><i><span class="brand-icon brand-icon--prometheus" aria-hidden="true"></span>Prometheus</i><i><span class="brand-icon brand-icon--grafana" aria-hidden="true"></span>Grafana</i><i>Node Exporter</i><i>CloudWatch Alarms</i><i>SNS Alerts</i></p></article>
+    <article><h3 class="icon-title"><span class="brand-icon brand-icon--linux" aria-hidden="true"></span>Linux</h3><p class="pills"><i>RHEL</i><i>CentOS</i><i>Debian</i><i>Bash</i><i>Cron</i><i>Rsync</i><i>LVM</i><i>SSH hardening</i></p></article>
+    <article><h3>Web and deployment</h3><p class="pills"><i><span class="brand-icon brand-icon--nginx" aria-hidden="true"></span>Nginx</i><i>Apache</i><i>Tomcat</i><i>PM2</i><i>Load balancing</i><i>LAMP</i></p></article>
     <article><h3>Security and networking</h3><p class="pills"><i>SSL/TLS</i><i>DNS</i><i>TCP/IP</i><i>NACL</i><i>Security Groups</i><i>IPTables</i></p></article>
-    <article><h3>Data and code</h3><p class="pills"><i>PostgreSQL</i><i>MySQL replication</i><i>Python</i><i>Java</i><i>Node.js</i><i>SQL</i></p></article>
+    <article><h3>Data and code</h3><p class="pills"><i><span class="brand-icon brand-icon--postgresql" aria-hidden="true"></span>PostgreSQL</i><i>MySQL replication</i><i><span class="brand-icon brand-icon--python" aria-hidden="true"></span>Python</i><i>Java</i><i>Node.js</i><i>SQL</i></p></article>
     <article><h3>Cost optimization</h3><p class="pills"><i>Reserved</i><i>Spot</i><i>On-Demand</i><i>Auto Scaling</i></p></article>
   </div>
 </section>
@@ -127,25 +131,26 @@
   <h2>Projects</h2>
   <div class="grid">
     <article class="feature">
-      <h3>AWS Cloud Operations and Intelligent Resource Monitoring Platform</h3>
+      <h3 class="icon-title"><span class="brand-icon brand-icon--aws" aria-hidden="true"></span>AWS Cloud Operations and Intelligent Resource Monitoring Platform</h3>
       <p>Finds resources across EC2, RDS, EBS, S3, ALB, Lambda, Elastic IP and NAT Gateway automatically, tracks CPU and performance with CloudWatch, and sends alerts for critical conditions. One dashboard replaced manual audits and cut monitoring effort by 40%.</p>
     </article>
-    <article><h3>AI Crop Price Prediction</h3><p>A machine learning web app (Python, Pandas, Scikit-learn, Streamlit, AWS) that predicts crop prices so farmers can plan when to sell.</p></article>
-    <article><h3>AWS EC2 + Nginx Reverse Proxy</h3><p>Node.js app on EC2 behind Nginx, managed with PM2.</p></article>
-    <article><h3>Docker Container Deployment</h3><p>Containerised app deployment with Docker.</p></article>
-    <article><h3>AWS VPC Infrastructure</h3><p>Custom VPC with subnets, NACLs and Security Groups.</p></article>
-    <article><h3>Cloud Monitoring</h3><p>CloudWatch metrics, alarms and SNS notifications.</p></article>
+    <article><h3 class="icon-title"><span class="brand-icon brand-icon--python" aria-hidden="true"></span>AI Crop Price Prediction</h3><p>A machine learning web app (Python, Pandas, Scikit-learn, Streamlit, AWS) that predicts crop prices so farmers can plan when to sell.</p></article>
+    <article><h3 class="icon-title"><span class="brand-icon brand-icon--nginx" aria-hidden="true"></span>AWS EC2 + Nginx Reverse Proxy</h3><p>Node.js app on EC2 behind Nginx, managed with PM2.</p></article>
+    <article><h3 class="icon-title"><span class="brand-icon brand-icon--docker" aria-hidden="true"></span>Docker Container Deployment</h3><p>Containerised app deployment with Docker.</p></article>
+    <article><h3 class="icon-title"><span class="brand-icon brand-icon--aws" aria-hidden="true"></span>AWS VPC Infrastructure</h3><p>Custom VPC with subnets, NACLs and Security Groups.</p></article>
+    <article><h3 class="icon-title"><span class="brand-icon brand-icon--prometheus" aria-hidden="true"></span>Cloud Monitoring</h3><p>CloudWatch metrics, alarms and SNS notifications.</p></article>
   </div>
   <p class="more"><a href="https://github.com/rajuashok325" target="_blank" rel="noopener">See the code on GitHub</a></p>
 </section>
 
 <section id="certs" class="section">
+  <p class="cert-owner">Raju Ashok</p>
   <h2>Certifications</h2>
   <ul class="certs">
-    <li><b>AWS Certified Cloud Practitioner</b></li>
+    <li class="aws-certification"><span><b>AWS Certified Cloud Practitioner</b></span><img class="aws-cert-badge" src="assets/certifications/aws-certified-cloud-practitioner-badge.png" alt="Official AWS Certified Cloud Practitioner certification badge" width="72" height="72" decoding="async"></li>
     <li>AWS Cloud Practitioner Essentials <small>Nov 2026</small></li>
     <li>AWS Job Roles in the Cloud <small>Nov 2026</small></li>
-    <li>Docker Foundations Professional Certificate, LinkedIn Learning <small>Jul 2026</small></li>
+    <li><span class="cert-list-label"><span class="brand-icon brand-icon--docker" aria-hidden="true"></span>Docker Foundations Professional Certificate, LinkedIn Learning</span><small>Jul 2026</small></li>
     <li>AI DevOps Analyst, NASSCOM <small>Jul 2026</small></li>
     <li>Cloud Computing Fundamentals, IBM Skills Build <small>Sep 2026</small></li>
     <li>Python Machine Learning Fundamentals, Udemy <small>Oct 2026</small></li>
@@ -159,7 +164,7 @@
         <img src="assets/certifications/aws-cloud-practitioner-essentials.png" alt="AWS Cloud Practitioner Essentials certificate" loading="lazy" decoding="async">
         <span class="certificate-zoom" aria-hidden="true">View certificate ↗</span>
       </a>
-      <div class="certificate-caption"><h3>AWS Cloud Practitioner Essentials</h3><p>AWS Training &amp; Certification</p></div>
+      <div class="certificate-caption"><h3 class="icon-title"><span class="brand-icon brand-icon--aws" aria-hidden="true"></span>AWS Cloud Practitioner Essentials</h3><p>AWS Training &amp; Certification</p></div>
     </article>
     <article class="certificate-card">
       <a class="certificate-image" href="assets/certifications/ibm-cloud-computing-fundamentals.png" target="_blank" rel="noopener" aria-label="Open Cloud Computing Fundamentals certificate">
@@ -180,7 +185,7 @@
         <img src="assets/certifications/docker-foundations-professional-certificate.png" alt="Docker Foundations Professional Certificate from LinkedIn Learning" loading="lazy" decoding="async">
         <span class="certificate-zoom" aria-hidden="true">View certificate ↗</span>
       </a>
-      <div class="certificate-caption"><h3>Docker Foundations Professional Certificate</h3><p>LinkedIn Learning</p></div>
+      <div class="certificate-caption"><h3 class="icon-title"><span class="brand-icon brand-icon--docker" aria-hidden="true"></span>Docker Foundations Professional Certificate</h3><p>LinkedIn Learning</p></div>
     </article>
     <article class="certificate-card">
       <a class="certificate-image" href="assets/certifications/ai-devops-analyst-nasscom.png" target="_blank" rel="noopener" aria-label="Open AI DevOps Analyst certificate">

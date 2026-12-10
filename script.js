@@ -4,6 +4,11 @@ const menu = document.getElementById('menu');
 const themeToggle = document.querySelector('.theme-toggle');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const savedTheme = localStorage.getItem('theme');
+const likeButtons = document.querySelectorAll('.portfolio-like');
+const likeCounts = document.querySelectorAll('[data-like-count]');
+const petalLayer = document.querySelector('.petal-layer');
+const savedLike = localStorage.getItem('portfolioLiked') === 'true';
+let petalCleanup;
 
 root.dataset.theme = savedTheme === 'light' ? 'light' : 'dark';
 
@@ -156,4 +161,79 @@ document.querySelectorAll('.btn').forEach(button => {
     button.appendChild(ripple);
     setTimeout(() => ripple.remove(), 600);
   });
+});
+
+function updateLikeButtons(isLiked) {
+  likeButtons.forEach(button => {
+    button.setAttribute('aria-pressed', String(isLiked));
+    button.setAttribute('aria-label', `Like my portfolio, ${isLiked ? 1 : 0} like${isLiked ? '' : 's'} saved on this device`);
+  });
+  likeCounts.forEach(count => {
+    count.textContent = isLiked ? '1' : '0';
+  });
+}
+
+function celebrateLike(button) {
+  if (reducedMotion) return;
+  window.clearTimeout(petalCleanup);
+  petalLayer.replaceChildren();
+  const bounds = button.getBoundingClientRect();
+  const burst = document.createElement('span');
+  burst.className = 'like-burst';
+  burst.style.setProperty('--burst-x', `${bounds.left + bounds.width / 2}px`);
+  burst.style.setProperty('--burst-y', `${bounds.top + bounds.height / 2}px`);
+  [0, 1, 2].forEach(index => {
+    const ring = document.createElement('span');
+    ring.className = 'like-burst-ring';
+    ring.style.animationDelay = `${index * 0.12}s`;
+    burst.appendChild(ring);
+  });
+  petalLayer.appendChild(burst);
+
+  const petalColors = ['#ff6b8a', '#ff91a4', '#ffb454', '#ffe066', '#7bdcb5', '#74c0fc', '#c792ea'];
+  const petalShapes = ['80% 10% 75% 15%', '75% 20% 85% 15%', '85% 15% 70% 20%'];
+  for (let index = 0; index < 50; index += 1) {
+    const isPetal = index < 34;
+    const particle = document.createElement('span');
+    const spin = Math.round(Math.random() * 900 - 450);
+    particle.className = isPetal ? 'falling-petal' : 'falling-sparkle';
+    particle.style.left = `${Math.random() * 100}%`;
+    particle.style.setProperty('--particle-color', petalColors[index % petalColors.length]);
+    const drift = Math.round(Math.random() * 260 - 130);
+    particle.style.setProperty('--drift', `${drift}px`);
+    particle.style.setProperty('--drift-half', `${Math.round(drift / 2)}px`);
+    particle.style.setProperty('--spin-half', `${Math.round(spin / 2)}deg`);
+    particle.style.setProperty('--spin', `${spin}deg`);
+    particle.style.animationDuration = `${3.2 + Math.random() * 1.1}s`;
+    particle.style.animationDelay = `${Math.random() * 0.6}s`;
+    if (isPetal) {
+      particle.style.borderRadius = petalShapes[index % petalShapes.length];
+      particle.style.width = `${9 + Math.round(Math.random() * 8)}px`;
+      particle.style.height = `${14 + Math.round(Math.random() * 9)}px`;
+    } else {
+      const size = 4 + Math.round(Math.random() * 5);
+      particle.style.width = `${size}px`;
+      particle.style.height = `${size}px`;
+    }
+    petalLayer.appendChild(particle);
+  }
+
+  petalCleanup = window.setTimeout(() => {
+    petalLayer.replaceChildren();
+  }, 5000);
+}
+
+updateLikeButtons(savedLike);
+likeButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    const isLiked = button.getAttribute('aria-pressed') !== 'true';
+    localStorage.setItem('portfolioLiked', String(isLiked));
+    updateLikeButtons(isLiked);
+    if (isLiked) celebrateLike(button);
+  });
+});
+
+window.addEventListener('storage', event => {
+  if (event.key !== 'portfolioLiked') return;
+  updateLikeButtons(event.newValue === 'true');
 });

@@ -167,7 +167,6 @@ nav a:hover{color:var(--accent)}
 .portfolio-like[aria-pressed="true"] .like-count{border-color:rgba(239,71,111,.35);background:rgba(239,71,111,.1);color:#ff829a;animation:like-count-pop .4s ease-out}
 @keyframes like-heart-pop{0%{transform:scale(1)}38%{transform:scale(1.55) rotate(-12deg)}68%{transform:scale(.88) rotate(6deg)}100%{transform:scale(1)}}
 @keyframes like-count-pop{0%{transform:scale(.7)}70%{transform:scale(1.2)}100%{transform:scale(1)}}
-.like-note{color:var(--muted);font-size:.66rem;line-height:1.35}
 .footer-like{align-items:center;margin:0 auto 1.8rem}
 .petal-layer{position:fixed;z-index:30;inset:0;overflow:hidden;pointer-events:none}
 .like-burst{position:absolute;inset:0;pointer-events:none}

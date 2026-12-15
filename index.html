@@ -101,14 +101,101 @@
 <section id="skills" class="section skills">
   <h2>Skills</h2>
   <div class="grid">
-    <article class="aws-skill-card"><div class="skill-card-heading"><h3>AWS Cloud</h3><span class="aws-logo" aria-label="Amazon Web Services"><span class="brand-icon brand-icon--aws" aria-hidden="true"></span></span></div><p class="pills"><i>EC2</i><i>ALB</i><i>VPC</i><i>S3</i><i>CloudFront</i><i>IAM</i><i>RDS</i><i>Route 53</i><i>Lambda</i><i>API Gateway</i><i>SNS</i><i>SQS</i><i>CloudWatch</i><i>Auto Scaling</i><i>AWS CLI</i></p></article>
-    <article><h3>IaC and CI/CD</h3><p class="pills"><i><span class="brand-icon brand-icon--terraform" aria-hidden="true"></span>Terraform</i><i><span class="brand-icon brand-icon--jenkins" aria-hidden="true"></span>Jenkins</i><i>GitHub Webhooks</i><i><span class="brand-icon brand-icon--git" aria-hidden="true"></span>Git</i><i><span class="brand-icon brand-icon--docker" aria-hidden="true"></span>Docker</i></p></article>
-    <article><h3>Monitoring</h3><p class="pills"><i><span class="brand-icon brand-icon--prometheus" aria-hidden="true"></span>Prometheus</i><i><span class="brand-icon brand-icon--grafana" aria-hidden="true"></span>Grafana</i><i>Node Exporter</i><i>CloudWatch Alarms</i><i>SNS Alerts</i></p></article>
-    <article><h3 class="icon-title"><span class="brand-icon brand-icon--linux" aria-hidden="true"></span>Linux</h3><p class="pills"><i>RHEL</i><i>CentOS</i><i>Debian</i><i>Bash</i><i>Cron</i><i>Rsync</i><i>LVM</i><i>SSH hardening</i></p></article>
-    <article><h3>Web and deployment</h3><p class="pills"><i><span class="brand-icon brand-icon--nginx" aria-hidden="true"></span>Nginx</i><i>Apache</i><i>Tomcat</i><i>PM2</i><i>Load balancing</i><i>LAMP</i></p></article>
-    <article><h3>Security and networking</h3><p class="pills"><i>SSL/TLS</i><i>DNS</i><i>TCP/IP</i><i>NACL</i><i>Security Groups</i><i>IPTables</i></p></article>
-    <article><h3>Data and code</h3><p class="pills"><i><span class="brand-icon brand-icon--postgresql" aria-hidden="true"></span>PostgreSQL</i><i>MySQL replication</i><i><span class="brand-icon brand-icon--python" aria-hidden="true"></span>Python</i><i>Java</i><i>Node.js</i><i>SQL</i></p></article>
-    <article><h3>Cost optimization</h3><p class="pills"><i>Reserved</i><i>Spot</i><i>On-Demand</i><i>Auto Scaling</i></p></article>
+    <article class="aws-skill-card">
+      <div class="skill-card-heading"><h3>AWS Cloud</h3><span class="aws-logo" aria-label="Amazon Web Services"><span class="brand-icon brand-icon--aws" aria-hidden="true"></span></span></div>
+      <ul class="skill-notes">
+        <li><strong>EC2</strong> — Launched and managed Amazon Linux instances; configured server environments, SSH access, and separate frontend, backend, and database tiers.</li>
+        <li><strong>ALB</strong> — Explored application load balancing, target groups, health checks, traffic distribution, and backend availability.</li>
+        <li><strong>VPC</strong> — Worked with VPC networking, IP addressing, public and private networks, and EC2 connectivity.</li>
+        <li><strong>S3</strong> — Studied object storage and bucket management for website assets, product images, and backups.</li>
+        <li><strong>CloudFront</strong> — Explored CDN architecture, global content delivery, caching, and website performance.</li>
+        <li><strong>IAM</strong> — Studied roles and permissions, including assigning EC2 roles for secure access to AWS resources.</li>
+        <li><strong>RDS</strong> — Explored managed relational databases, PostgreSQL hosting, connectivity, and database security.</li>
+        <li><strong>Route 53</strong> — Studied DNS management and routing domains to AWS application endpoints.</li>
+        <li><strong>Lambda</strong> — Explored serverless function execution and event-driven application architecture.</li>
+        <li><strong>API Gateway</strong> — Studied API management, request routing, and integration with backend services.</li>
+        <li><strong>SNS</strong> — Explored notification topics, email alerts, and event-based messaging.</li>
+        <li><strong>SQS</strong> — Studied message queues for asynchronous communication and decoupling services.</li>
+        <li><strong>CloudWatch</strong> — Explored AWS resource metrics, logs, and monitoring dashboards.</li>
+        <li><strong>Auto Scaling</strong> — Studied scaling policies for adjusting EC2 capacity to workload demand.</li>
+        <li><strong>AWS CLI</strong> — Practiced configuring the CLI and managing AWS resources with commands.</li>
+      </ul>
+    </article>
+    <article>
+      <h3>IaC and CI/CD</h3>
+      <ul class="skill-notes">
+        <li><strong>Terraform</strong> — Studied Infrastructure as Code and configuration files; explored automated AWS infrastructure provisioning.</li>
+        <li><strong>Jenkins</strong> — Installed and configured Jenkins on EC2, including Java 21, master-agent architecture, SSH credentials, and agent connectivity.</li>
+        <li><strong>GitHub Webhooks</strong> — Explored connecting repository events to Jenkins pipeline triggers.</li>
+        <li><strong>Git</strong> — Managed repositories and source code; practiced cloning, branching, and troubleshooting authentication.</li>
+        <li><strong>Docker</strong> — Studied containerization and Docker architecture; explored images, containers, and application deployment.</li>
+      </ul>
+    </article>
+    <article>
+      <h3>Monitoring</h3>
+      <ul class="skill-notes">
+        <li><strong>Prometheus</strong> — Studied metrics collection and monitoring architecture for CPU, memory, and server performance.</li>
+        <li><strong>Grafana</strong> — Explored dashboards and visualizing metrics collected by Prometheus.</li>
+        <li><strong>Node Exporter</strong> — Studied Linux system metrics, including CPU, memory, disk, and host monitoring.</li>
+        <li><strong>CloudWatch Alarms</strong> — Explored threshold-based alarms for CPU utilization and AWS resource monitoring.</li>
+        <li><strong>SNS Alerts</strong> — Studied integrating monitoring events with SNS for automated notifications.</li>
+      </ul>
+    </article>
+    <article>
+      <h3 class="icon-title"><span class="brand-icon brand-icon--linux" aria-hidden="true"></span>Linux</h3>
+      <ul class="skill-notes">
+        <li><strong>RHEL</strong> — Studied enterprise Linux administration and system management.</li>
+        <li><strong>CentOS</strong> — Explored Linux server administration, package management, services, and filesystem operations.</li>
+        <li><strong>Debian</strong> — Studied Debian-based administration, package installation, and system configuration.</li>
+        <li><strong>Bash</strong> — Practiced shell scripting and automating repetitive Linux administration tasks.</li>
+        <li><strong>Cron</strong> — Explored scheduling recurring tasks with cron expressions.</li>
+        <li><strong>Rsync</strong> — Studied file synchronization and transferring backups between Linux servers.</li>
+        <li><strong>LVM</strong> — Explored logical volumes, volume groups, and disk management.</li>
+        <li><strong>SSH hardening</strong> — Worked with SSH key authentication, secure remote access, and permission management.</li>
+      </ul>
+    </article>
+    <article>
+      <h3>Web and deployment</h3>
+      <ul class="skill-notes">
+        <li><strong>Nginx</strong> — Configured server blocks and explored frontend hosting, reverse proxying, and backend API routing.</li>
+        <li><strong>Apache</strong> — Studied web server architecture, virtual hosting, and web application deployment.</li>
+        <li><strong>Tomcat</strong> — Explored Java application server concepts and deploying Java web applications.</li>
+        <li><strong>PM2</strong> — Managed Node.js processes, startup, restarts, logs, and troubleshooting.</li>
+        <li><strong>Load balancing</strong> — Studied distributing traffic across servers with Nginx reverse proxies and AWS load balancing.</li>
+        <li><strong>LAMP</strong> — Studied the Linux, Apache, MySQL, and PHP stack for traditional web hosting.</li>
+      </ul>
+    </article>
+    <article>
+      <h3>Security and networking</h3>
+      <ul class="skill-notes">
+        <li><strong>SSL/TLS</strong> — Studied HTTPS encryption, certificates, and secure application access.</li>
+        <li><strong>DNS</strong> — Explored name resolution, DNS records, and mapping domains to IP addresses.</li>
+        <li><strong>TCP/IP</strong> — Worked with IP addressing, ports, network protocols, and connectivity troubleshooting.</li>
+        <li><strong>NACL</strong> — Studied subnet-level network traffic filtering and inbound and outbound rules.</li>
+        <li><strong>Security Groups</strong> — Configured and troubleshot EC2 access rules for SSH, HTTP, HTTPS, and Jenkins.</li>
+        <li><strong>IPTables</strong> — Explored Linux packet filtering and controlling network traffic.</li>
+      </ul>
+    </article>
+    <article>
+      <h3>Data and code</h3>
+      <ul class="skill-notes">
+        <li><strong>PostgreSQL</strong> — Installed and configured PostgreSQL on Linux; created databases, users, tables, permissions, and connections.</li>
+        <li><strong>MySQL replication</strong> — Studied primary-replica architecture, binary logs, data synchronization, replication lag, and read scaling.</li>
+        <li><strong>Python</strong> — Practiced fundamentals, functions, loops, and exception handling; explored scripting for DevOps and monitoring.</li>
+        <li><strong>Java</strong> — Installed and configured Java 21 on EC2 for Jenkins runtime requirements.</li>
+        <li><strong>Node.js</strong> — Worked on TechStore backend microservices for authentication, users, products, and orders with PostgreSQL and PM2.</li>
+        <li><strong>SQL</strong> — Practiced database and table management, CRUD operations, users, permissions, primary keys, and foreign keys.</li>
+      </ul>
+    </article>
+    <article>
+      <h3>Cost optimization</h3>
+      <ul class="skill-notes">
+        <li><strong>Reserved Instances</strong> — Studied commitment-based EC2 pricing and long-term compute cost savings.</li>
+        <li><strong>Spot Instances</strong> — Explored discounted spare EC2 capacity and interruption handling.</li>
+        <li><strong>On-Demand Instances</strong> — Studied pay-as-you-go pricing and flexible compute provisioning.</li>
+        <li><strong>Auto Scaling</strong> — Explored adjusting EC2 capacity to workload to help manage infrastructure costs.</li>
+      </ul>
+    </article>
   </div>
 </section>
 
@@ -160,16 +247,16 @@
   <p class="cert-owner">Raju Ashok</p>
   <h2>Certifications</h2>
   <ul class="certs">
-    <li class="aws-certification"><span><b>AWS Certified Cloud Practitioner</b></span><img class="aws-cert-badge" src="assets/certifications/aws-certified-cloud-practitioner-badge.png" alt="Official AWS Certified Cloud Practitioner certification badge" width="72" height="72" decoding="async"></li>
-    <li>AWS Cloud Practitioner Essentials <small>Nov 2026</small></li>
-    <li>AWS Job Roles in the Cloud <small>Nov 2026</small></li>
-    <li><span class="cert-list-label"><span class="brand-icon brand-icon--docker" aria-hidden="true"></span>Docker Foundations Professional Certificate, LinkedIn Learning</span><small>Jul 2026</small></li>
-    <li>AI DevOps Analyst, NASSCOM <small>Jul 2026</small></li>
-    <li>Cloud Computing Fundamentals, IBM Skills Build <small>Sep 2026</small></li>
-    <li>Python Machine Learning Fundamentals, Udemy <small>Oct 2026</small></li>
-    <li>TCS iON Career Edge: Young Professional <small>Oct 2026</small></li>
-    <li>Introduction to Model Context Protocol, Anthropic</li>
-    <li>AI Tools Workshop, be10X <small>Jan 2025</small></li>
+    <li class="aws-certification"><span><b>AWS Certified Cloud Practitioner</b> <span class="cert-description">— foundational knowledge of AWS services, cloud concepts, security, and pricing.</span></span><img class="aws-cert-badge" src="assets/certifications/aws-certified-cloud-practitioner-badge.png" alt="Official AWS Certified Cloud Practitioner certification badge" width="72" height="72" decoding="async"></li>
+    <li><b>AWS Cloud Practitioner Essentials</b> <span class="cert-description">— introduction to AWS cloud concepts, core services, security, and billing.</span><small>Nov 2026</small></li>
+    <li><b>AWS Job Roles in the Cloud</b> <span class="cert-description">— overview of cloud job roles and the responsibilities and skills they involve.</span><small>Nov 2026</small></li>
+    <li><span class="cert-list-label"><span class="brand-icon brand-icon--docker" aria-hidden="true"></span><b>Docker Foundations Professional Certificate</b></span> <span class="cert-description">— fundamentals of containers, images, and Docker workflows.</span><small>Jul 2026 · LinkedIn Learning</small></li>
+    <li><b>AI DevOps Analyst, NASSCOM</b> <span class="cert-description">— explored the AI DevOps Analyst role and AI-enabled DevOps concepts.</span><small>Jul 2026</small></li>
+    <li><b>Cloud Computing Fundamentals, IBM Skills Build</b> <span class="cert-description">— foundations of cloud computing models, services, and use cases.</span><small>Sep 2026</small></li>
+    <li><b>Python Machine Learning Fundamentals, Udemy</b> <span class="cert-description">— introductory machine learning concepts and workflows using Python.</span><small>Oct 2026</small></li>
+    <li><b>TCS iON Career Edge: Young Professional</b> <span class="cert-description">— professional communication and workplace-readiness fundamentals.</span><small>Oct 2026</small></li>
+    <li><b>Introduction to Model Context Protocol, Anthropic</b> <span class="cert-description">— how MCP connects AI applications with external tools and data.</span></li>
+    <li><b>AI Tools Workshop, be10X</b> <span class="cert-description">— introduction to AI tools and practical productivity use cases.</span><small>Jan 2025</small></li>
   </ul>
   <div class="certificate-gallery" aria-label="Certificate gallery">
     <article class="certificate-card">

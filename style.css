@@ -302,7 +302,8 @@ nav a:hover{color:var(--accent)}
 .certs li:hover{transform:translateY(-3px);border-color:rgba(229,210,196,.3);box-shadow:0 12px 28px rgba(0,0,0,.12)}
 .certs li:first-child{border-color:rgba(229,210,196,.25);background:var(--surface-raised)}
 .certs li b{color:var(--accent)}
-.certs small{display:block;margin-top:.2rem;color:var(--muted);font-size:.7rem}
+.certs small{display:inline;margin-left:.45rem;color:var(--muted);font-size:.7rem}
+.cert-description{color:var(--muted);font-weight:400}
 #certs .cert-owner{margin-bottom:.35rem;color:var(--accent);font-size:.82rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
 .certs .aws-certification{display:flex;align-items:center;justify-content:space-between;gap:1rem}
 .aws-certification img{width:4.5rem;height:4.5rem;flex:none;border:1px solid var(--line);border-radius:50%;background:#fff;object-fit:cover}
@@ -320,6 +321,10 @@ nav a:hover{color:var(--accent)}
 .certificate-caption p{margin-top:.25rem;color:var(--muted);font-size:.72rem}
 .edu{margin:2.3rem 0 .5rem;font-size:1.2rem}
 .section>p:not(.wide){color:var(--muted)}
+.skill-notes{display:grid;gap:.55rem;margin:1rem 0 0;padding-left:1rem}
+.skill-notes li{color:var(--muted);font-size:.78rem;line-height:1.55}
+.skill-notes li::marker{color:var(--accent)}
+.skill-notes strong{color:var(--text)}
 footer{padding:5rem 5vw 2rem;border-top:1px solid var(--line);background:var(--surface);text-align:center}
 footer h2{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.05em}
 footer p{margin:.7rem 0 1.6rem;color:var(--muted)}
